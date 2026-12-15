@@ -1,0 +1,9 @@
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+
+export default defineConfig({
+  plugins: [react()],
+  // Netlify publishes build/ (netlify.toml), as it did under Create React App.
+  build: { outDir: "build" },
+  server: { port: 3000 },
+});

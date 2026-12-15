@@ -43,7 +43,7 @@ const buildPath = (width: number, height: number, trails: Band[]) => {
 const AnniversaryPath = ({ children }: { children: React.ReactNode }) => {
   const containerRef = useRef<HTMLDivElement>(null);
   const lineRef = useRef<SVGPathElement>(null);
-  const frameRef = useRef<number>();
+  const frameRef = useRef<number | undefined>(undefined);
 
   const [box, setBox] = useState({ width: 0, height: 0 });
   const [shelters, setShelters] = useState<Band[]>([]);
