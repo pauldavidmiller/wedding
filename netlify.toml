@@ -13,3 +13,9 @@
 
 # /api/notify is routed by the function's own config (netlify/functions/notify.mts),
 # which also rate-limits it.
+
+# Vite names these files by content hash, so browsers can keep them for good.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
