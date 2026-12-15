@@ -88,7 +88,7 @@ body {
 }
 
 .signature h2 {
-  color: #d9534f;
+  color: #c9302c;
   @apply text-5xl playfair-display-font uppercase tracking-widest;
 }
 
@@ -204,7 +204,7 @@ body {
 }
 
 .section-pink h2 {
-  color: #d9534f;
+  color: #c9302c;
 }
 
 /* About */
@@ -247,7 +247,7 @@ body {
 
 .venue-description {
   font-size: 1em;
-  color: #6c757d;
+  color: #5a6268;
   margin-bottom: 30px;
 }
 
@@ -310,7 +310,7 @@ body {
 }
 
 .hotel-link {
-  color: #d9534f;
+  color: #c9302c;
   @apply underline underline-offset-4 whitespace-nowrap;
 }
 
@@ -676,14 +676,14 @@ body {
 }
 
 .password-prompt-container h3 {
-  color: #d9534f;
+  color: #c9302c;
   @apply text-5xl font-bold cursive-font tracking-wider;
   @apply pt-4;
 }
 
 .password-prompt-container h4 {
   margin-bottom: 10px;
-  color: #d9534f;
+  color: #c9302c;
   @apply text-4xl;
 }
 
@@ -697,7 +697,7 @@ body {
 
 .password-prompt-container p {
   margin-bottom: 10px;
-  color: #6c757d;
+  color: #5a6268;
 }
 
 .password-prompt-container input {
@@ -713,11 +713,11 @@ body {
 
 .password-prompt-container input:focus {
   outline: none;
-  border-color: #d9534f;
+  border-color: #c9302c;
 }
 
 .password-prompt-container button {
-  background-color: #d9534f;
+  background-color: #c9302c;
   color: white;
   padding: 10px 20px;
   border: none;
@@ -728,7 +728,7 @@ body {
 }
 
 .password-prompt-container button:hover {
-  background-color: #c9302c;
+  background-color: #a52a26;
 }
 
 .password-prompt-carousel {
@@ -736,7 +736,7 @@ body {
 }
 
 .error-message {
-  color: #d9534f;
+  color: #c9302c;
   margin-top: 10px;
 }
 
@@ -836,7 +836,7 @@ body {
       rgba(255, 255, 255, 0.18),
       transparent 60%
     ),
-    linear-gradient(160deg, #7b1d2b 0%, #a83244 45%, #d9534f 100%);
+    linear-gradient(160deg, #7b1d2b 0%, #a83244 45%, #c9302c 100%);
   /* Pinned to the viewport so the wash stays even however tall the page grows */
   background-attachment: fixed;
   color: #fff8f0;
